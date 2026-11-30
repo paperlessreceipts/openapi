@@ -1,7 +1,7 @@
 openapi: 3.1.0
 info:
   title: Yocuda eReceipts API v2
-  version: 2.0.0-beta.20
+  version: 2.0.0-beta.21
 externalDocs:
   description: Yocuda developer documentation
   url: https://developer.yocuda.com
@@ -839,6 +839,12 @@ components:
               rating_total:
                 type: integer
               rating_type:
+                type: string
+              survey_id:
+                type: string
+              survey_question_name:
+                type: string
+              survey_question_title:
                 type: string
               timestamp:
                 type: string
